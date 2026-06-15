@@ -50,28 +50,28 @@ export default function AgencyHeroSection() {
 
   const brandList: BrandList[] = [
     {
-      image: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-1.svg",
-      lightimg: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-light-1.svg",
+      image: "",
+      lightimg: "",
       name: "Brand 1",
     },
     {
-      image: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-2.svg",
-      lightimg: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-light-2.svg",
+      image: "",
+      lightimg: "",
       name: "Brand 2",
     },
     {
-      image: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-3.svg",
-      lightimg: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-light-3.svg",
+      image: "",
+      lightimg: "",
       name: "Brand 3",
     },
     {
-      image: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-4.svg",
-      lightimg: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-light-4.svg",
+      image: "",
+      lightimg: "",
       name: "Brand 4",
     },
     {
-      image: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-5.svg",
-      lightimg: "https://images.shadcnspace.com/assets/brand-logo/logoipsum-light-5.svg",
+      image: "",
+      lightimg: "",
       name: "Brand 5",
     },
   ];
